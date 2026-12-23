@@ -426,12 +426,6 @@
       "description": "An early port of wgpu to pure Blood. It translates WGSL to IR but can't draw yet."
     },
     {
-      "name": "bleeding-earcut",
-      "category": "Libraries",
-      "url": "https://github.com/lassenordahl/bleeding-earcut",
-      "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
-    },
-    {
       "name": "Blood packages",
       "category": "Libraries",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg",
@@ -460,6 +454,12 @@
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-css",
       "description": "Pure-Blood (caps: []) CSS3 and Cascade Level 5 parser, selector matcher, and Bloom-filtered rule index."
+    },
+    {
+      "name": "blood-earcut",
+      "category": "Libraries",
+      "url": "https://github.com/lassenordahl/blood-earcut",
+      "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
     },
     {
       "name": "blood-font-raster",
