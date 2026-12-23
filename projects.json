@@ -564,6 +564,12 @@
       "description": "An early pre-alpha Remote Desktop Protocol client library, with an example viewer. Its cryptography is unaudited."
     },
     {
+      "name": "bloodvh",
+      "category": "Libraries",
+      "url": "https://github.com/lassenordahl/bloodvh",
+      "description": "A mesh BVH for raycasts, mouse picking, closest points and collision tests, with scenes of many meshes and a browser demo."
+    },
+    {
       "name": "bpe",
       "category": "Libraries",
       "url": "https://github.com/superintelligenceco/bpe",
